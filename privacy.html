@@ -10,7 +10,7 @@
 <main>
   <p class="lang"><a href="gizlilik.html">Türkçe</a></p>
   <h1>Privacy Policy</h1>
-  <p class="meta">Lingo English Word Game · OFO Studio · Last updated: 16 December 2026</p>
+  <p class="meta">Lingo English Word Game · OFO Studio · Last updated: 30 December 2026</p>
 
   <p>This policy explains what information the <b>Lingo</b> word game for Android (package name <code>com.ofostudio.kelimeoyunu</code>) processes, why, and what rights you have. The app is developed by OFO Studio, which is responsible for this information.</p>
 
@@ -18,24 +18,27 @@
   <ul>
     <li>No account is needed. We do not ask for your name, email address, phone number or location.</li>
     <li>The game knows you only by an anonymous ID. Only the nickname you choose is shown on the leaderboard.</li>
-    <li>The app shows ads (Google AdMob). Google may use your device's advertising ID to serve them.</li>
-    <li>Your settings, best scores and game history are stored only on your own phone.</li>
+    <li>An ad appears only if you ask for it: you can watch a video to get a hint or extra tries (Google AdMob).</li>
+    <li>Your settings, best scores and game history are stored on your own phone.</li>
   </ul>
 
   <h2>1. Information stored on your phone</h2>
-  <p>Game settings (language, theme, mode, timer, sound, keyboard choice), your best scores per mode, your daily word results and your nickname are stored on your phone. They are not sent to us, and they are removed when you uninstall the app.</p>
+  <p>Game settings (language, theme, mode, timer, sound, keyboard, reminder), your best scores per mode, your daily streak, your daily word results and your nickname are stored on your phone. If Android backup is on, they may be part of the backup in your own Google account. Only what is listed below is sent to us.</p>
+  <p>If you turn on the daily reminder, your phone prepares the notifications itself. Nothing is sent to us or anyone else for this, and you can turn it off in the settings at any time.</p>
 
-  <h2>2. Daily word and leaderboard (Google Firebase)</h2>
-  <p>We use Google Firebase services to run the daily word leaderboard:</p>
+  <h2>2. Daily word, leaderboard and rooms (Google Firebase)</h2>
+  <p>We use Google Firebase services to run the daily word leaderboard and the rooms:</p>
   <ul>
     <li><b>Anonymous ID:</b> When the app first opens, Firebase Authentication gives you a random ID. It is not linked to your name, email or phone number.</li>
     <li><b>Nickname:</b> The nickname you pick, or the one the app suggests, shown on the leaderboard. We recommend not using your real name. It can be changed at most once a day; inappropriate nicknames are blocked.</li>
-    <li><b>Daily word result:</b> When you solve the daily word: the number of tries, the time in seconds, the resulting score and your colour grid (which letters were right, in the wrong place or not in the word; the words you guessed are not sent).</li>
+    <li><b>Daily word result:</b> When you solve the daily word: the number of tries, the time in seconds, the resulting score and your colour grid (which letters were right, in the wrong place or not in the word; the words you guessed are not sent), whether you watched a video, and the time of sending.</li>
+    <li><b>Rooms:</b> If you create or join a room, your nickname, score, time and colour grid are shown to the players in the room. The room is kept for at least a day and is deleted when its code is used again.</li>
+    <li><b>Word suggestions:</b> If you press “+ SUGGEST” next to a word that is not in the list, only that word and its language are sent to us with your anonymous ID.</li>
   </ul>
   <p>This information is stored in Google Cloud Firestore on servers in the European Union (Frankfurt, Germany). Your nickname and results can be seen by other players on the leaderboard. Firebase data processing terms: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
 
   <h2>3. Ads (Google AdMob)</h2>
-  <p>The app is free and shows full-screen ads through Google AdMob. Ads appear at natural breaks (between words, at the end of a game), at most once every few minutes, and never during the daily word.</p>
+  <p>If you press a video button to get a hint or extra tries, an ad video is shown through Google AdMob. No ad appears on its own, and no ad is downloaded before you press the button.</p>
   <p>To serve ads, count them and prevent fraud, Google may collect: your device's advertising ID, IP address (to infer approximate location), device model and operating system details, and ad interactions in the app. This information is processed directly by Google; we do not see or store it.</p>
   <ul>
     <li>Users in the European Economic Area, the United Kingdom and Switzerland are asked for consent to personalised ads through Google's consent form. You can change this choice later from within the app.</li>
@@ -45,24 +48,27 @@
   <p>How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
 
   <h2>4. Ad-free purchase (Google Play)</h2>
-  <p>You can remove ads with a one-time in-app purchase. Payment is handled entirely by Google Play; we never see your card or payment details. The app asks Google Play whether the purchase is valid and stores the result only on your phone.</p>
+  <p>Where the app offers an ad-free package, a one-time purchase gives you hints and extra tries without watching a video. Payment is handled entirely by Google Play; we never see your card or payment details. The app asks Google Play whether the purchase is valid and stores the result only on your phone.</p>
 
-  <h2>5. Who we share information with</h2>
-  <p>We do not sell your information. We do not share it with anyone other than the service providers described above (Google Firebase, Google AdMob, Google Play), except where required by law.</p>
+  <h2>5. App updates (Google Firebase, Cloudflare)</h2>
+  <p>The app looks at our page on Google Firebase Hosting (Cloudflare in older versions) to learn whether there is a new version and what the word of the day is, and downloads the update if there is one. As with every internet connection, the provider of the page technically processes your IP address. We send no information about you with this request.</p>
 
-  <h2>6. How long we keep it</h2>
+  <h2>6. Who we share information with</h2>
+  <p>We do not sell your information. We do not share it with anyone other than the service providers described above (Google Firebase, Google AdMob, Google Play, Cloudflare), except where required by law.</p>
+
+  <h2>7. How long we keep it</h2>
   <p>Your nickname, anonymous ID and daily word results are kept until you ask us to delete them, so that the leaderboard can also show past days. Information on your phone stays until you uninstall the app.</p>
 
-  <h2>7. Your rights and deletion requests</h2>
+  <h2>8. Your rights and deletion requests</h2>
   <p>You have the right to access, correct and request deletion of your personal data (including under the EU General Data Protection Regulation and Turkish law no. 6698, KVKK). To have your nickname and daily results deleted, email us at <a href="mailto:support@espiapp.com">support@espiapp.com</a> and include your in-app nickname. We will complete your request within 30 days.</p>
 
-  <h2>8. Children</h2>
+  <h2>9. Children</h2>
   <p>Lingo is designed for users aged 13 and over. We do not knowingly collect personal information from children under 13. If we learn that this has happened, we will delete that information.</p>
 
-  <h2>9. Security</h2>
+  <h2>10. Security</h2>
   <p>All data between the app and Google's servers is transferred encrypted (HTTPS). Data on the server is protected by access rules that let each player change only their own record.</p>
 
-  <h2>10. Changes</h2>
+  <h2>11. Changes</h2>
   <p>When we update this policy, the "Last updated" date on this page changes.</p>
 
   <h2>Contact</h2>
